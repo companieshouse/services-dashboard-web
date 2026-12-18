@@ -21,12 +21,11 @@
   "homepage": "https://github.com/companieshouse/services-dashboard-web#readme",
   "dependencies": {
     "@companieshouse/structured-logging-node": "^2.0.15",
-    "@types/mongodb": "^4.0.6",
     "@types/nunjucks": "^3.2.6",
     "date-fns": "^4.4.0",
     "dotenv": "^17.2.3",
     "express": "^5.0.6",
-    "mongodb": "^6.9.0",
+    "mongodb": "^7.8.0",
     "nunjucks": "^3.2.4",
     "nunjucks-date-filter": "^0.1.1",
     "semver": "^7.7.3",
